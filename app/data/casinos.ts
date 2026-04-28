@@ -65,22 +65,22 @@ const casinosRawData: CasinoRaw[] = [
   },
 
   // Mobile modal (only when ?gclid= present)
-  {
-    name: "Basswin",
-    logo: "/basswin.svg",
-    bonus: "GET UP TO £3,000 + 300 FREE SPINS",
-    url: "https://example-affiliate.com/?offer=basswin",
-    votes: 5771,
-    isMobile: true,
-  },
-  {
-    name: "SpinShark",
-    logo: "/spinshark.svg",
-    bonus: "UP TO £900 BONUS + 150 FREE SPINS",
-    url: "https://example-affiliate.com/?offer=spinshark",
-    votes: 4622,
-    isMobile: true,
-  },
+  // {
+  //   name: "Basswin",
+  //   logo: "/basswin.svg",
+  //   bonus: "GET UP TO £3,000 + 300 FREE SPINS",
+  //   url: "https://example-affiliate.com/?offer=basswin",
+  //   votes: 5771,
+  //   isMobile: true,
+  // },
+  // {
+  //   name: "SpinShark",
+  //   logo: "/spinshark.svg",
+  //   bonus: "UP TO £900 BONUS + 150 FREE SPINS",
+  //   url: "https://example-affiliate.com/?offer=spinshark",
+  //   votes: 4622,
+  //   isMobile: true,
+  // },
 ];
 
 export const casinos: Casino[] = casinosRawData.map((casino, index) => {
