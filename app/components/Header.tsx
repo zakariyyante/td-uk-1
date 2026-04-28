@@ -37,7 +37,7 @@ export default function Header() {
 
           <a
             href="/#casinos"
-            className="hidden lg:inline-flex items-center justify-center rounded-2xl px-5 py-3 text-sm font-extrabold uppercase tracking-wide text-[color:var(--foreground)] bg-gradient-to-r from-[color:var(--primary-2)] via-[color:var(--accent)] to-[color:var(--primary)] shadow-lg hover:opacity-95 transition-opacity"
+            className="hidden lg:inline-flex items-center justify-center rounded-2xl px-7 py-3 text-sm font-extrabold uppercase tracking-wide text-[color:var(--foreground)] bg-gradient-to-r from-[color:var(--primary-2)] via-[color:var(--accent)] to-[color:var(--primary)] shadow-lg hover:opacity-95 transition-opacity"
           >
             Play Now
           </a>
@@ -71,7 +71,7 @@ export default function Header() {
               <a
                 href="/#casinos"
                 onClick={() => setIsMenuOpen(false)}
-                className="mt-2 inline-flex items-center justify-center rounded-2xl px-5 py-3 text-sm font-extrabold uppercase tracking-wide text-[color:var(--foreground)] bg-gradient-to-r from-[color:var(--primary-2)] via-[color:var(--accent)] to-[color:var(--primary)] shadow-lg hover:opacity-95 transition-opacity"
+                className="mt-2 inline-flex items-center justify-center rounded-2xl px-7 py-3 text-sm font-extrabold uppercase tracking-wide text-[color:var(--foreground)] bg-gradient-to-r from-[color:var(--primary-2)] via-[color:var(--accent)] to-[color:var(--primary)] shadow-lg hover:opacity-95 transition-opacity"
               >
                 Play Now
               </a>

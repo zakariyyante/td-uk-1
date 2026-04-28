@@ -13,48 +13,18 @@ export default function Footer() {
           <Logo />
         </div>
 
-        <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 sm:gap-8 mb-6 sm:mb-8">
-          <div>
-            <h5 className="text-[color:var(--foreground)] font-semibold mb-2 sm:mb-3 text-sm sm:text-base">Quick Links</h5>
-            <ul className="space-y-1 sm:space-y-2 text-[color:var(--foreground)]/65 text-xs sm:text-sm">
-              <li>
-                <a href="/" className="underline underline-offset-2 decoration-white/20 hover:opacity-90 transition-opacity">
-                  Home
-                </a>
-              </li>
-              <li>
-                <a href="#casinos" className="underline underline-offset-2 decoration-white/20 hover:opacity-90 transition-opacity">
-                  Casinos
-                </a>
-              </li>
-            </ul>
-          </div>
-          <div>
-            <h5 className="text-[color:var(--foreground)] font-semibold mb-2 sm:mb-3 text-sm sm:text-base">Legal</h5>
-            <ul className="space-y-1 sm:space-y-2 text-[color:var(--foreground)]/65 text-xs sm:text-sm">
-              <li>
-                <a href="/privacy" className="underline underline-offset-2 decoration-white/20 hover:opacity-90 transition-opacity">
-                  Privacy
-                </a>
-              </li>
-              <li>
-                <a href="/terms" className="underline underline-offset-2 decoration-white/20 hover:opacity-90 transition-opacity">
-                  Terms
-                </a>
-              </li>
-              <li>
-                <a href="#about" className="underline underline-offset-2 decoration-white/20 hover:opacity-90 transition-opacity">
-                  About Us
-                </a>
-              </li>
-            </ul>
-          </div>
-          <div className="col-span-2">
-            <h5 className="text-[color:var(--foreground)] font-semibold mb-2 sm:mb-3 text-sm sm:text-base">Disclaimer</h5>
-            <p className="text-[color:var(--foreground)]/65 text-xs sm:text-sm leading-relaxed">
-              We publish independent comparisons and editorial content. Always check terms with the operator before you play. Gambling should be fun — set limits and never stake more than you can afford to lose.
-            </p>
-          </div>
+        <div className="border-y border-white/10 py-4 sm:py-5">
+          <nav className="flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-[11px] sm:text-xs tracking-wider font-semibold uppercase text-[color:var(--foreground)]/80">
+            <a className="hover:opacity-90 transition-opacity" href="/privacy#cookies">Cookie Policy</a>
+            <a className="hover:opacity-90 transition-opacity" href="/terms">Terms of Service</a>
+            <a className="hover:opacity-90 transition-opacity" href="/privacy">Privacy Policy</a>
+            <a className="hover:opacity-90 transition-opacity" href="/about">About Us</a>
+            <a className="hover:opacity-90 transition-opacity" href="/faq">FAQ</a>
+          </nav>
+
+          <p className="mt-4 text-[11px] sm:text-xs leading-relaxed text-[color:var(--foreground)]/70">
+            {BRAND.domain.toUpperCase()} IS A COMPLETELY INDEPENDENT WEBSITE THAT OFFERS NEWS, OPINIONS AND INSIGHT RELATING TO ONLINE CASINOS. THEREFORE, ALL OPINIONS PRESENTED HERE ARE OUR OWN AND NOT THOSE OF THE COMPANIES MENTIONED ON THIS WEBSITE. ANYWHERE WE PRESENT A FACT, WE ARE ABLE TO CORROBORATE IT. THE BRANDS FEATURED HERE ALL PRESENT THEIR OWN TERMS AND CONDITIONS ON THEIR RESPECTIVE WEBSITES AND USERS SHOULD ALWAYS MAKE SURE TO READ THEM BEFORE PLAYING. ALL TERMS AND CONDITIONS PERTAINING TO SPECIFIC ADVICE ON THIS WEBSITE CAN BE FOUND BELOW AND ON THE BRANDS' OWN WEBSITE. IN ORDER TO RATE EACH CASINO, WE USE INFORMATION FROM VARIOUS SOURCES INCLUDING USER COMMENTS AND THIRD-PARTY REVIEWS. OCCASIONALLY, WE ALSO TAKE INTO ACCOUNT OUR OWN ALGORITHMS AS WELL AS THOSE OF THIRD-PARTY AGENCIES. IN ORDER TO KEEP THIS INFORMATION COMPLETELY FREE FOR OUR USERS, WE MAY TAKE PAYMENT FROM SOME OF THE COMPANIES LISTED HERE. WE STRIVE TO ENSURE THAT ALL INFORMATION HERE IS FACTUAL AT TIME OF WRITING, WE HEREBY DISAVOW ALL GUARANTEES FEATURED HERE. THIS INCLUDES CLAIMS AS REGARDS RELEVANCE, APPLICATION AND ANY MARKETING MATERIALS. {BRAND.domain.toUpperCase()} IS AN "AS-IS" SITE, MEANING ANY USE OF THE SITE OR INFORMATION PROVIDED ON IT IS STRICTLY AT THE USER'S OWN RISK.
+          </p>
         </div>
         
         <div className="mt-6 sm:mt-10 flex flex-col items-center gap-3">
@@ -71,7 +41,7 @@ export default function Footer() {
                 className="justify-self-center hover:opacity-90 transition-opacity"
               >
                 <Image
-                  src="/gambleaware.png"
+                  src="/gamble-aware-logo.svg"
                   alt="GambleAware"
                   width={320}
                   height={80}
@@ -85,7 +55,7 @@ export default function Footer() {
                 aria-label="Visit GamCare"
                 className="justify-self-center hover:opacity-90 transition-opacity"
               >
-                <Image src="/gamcare.png" alt="GamCare" width={220} height={48} className="h-10 w-auto" />
+                <Image src="/cam-care-logo.svg" alt="GamCare" width={220} height={48} className="h-10 w-auto" />
               </a>
               <a
                 href="https://www.gamstop.co.uk"
@@ -95,7 +65,7 @@ export default function Footer() {
                 className="justify-self-center hover:opacity-90 transition-opacity"
               >
                 <Image
-                  src="/gamestop.png"
+                  src="/gamstop-vector-logo.svg"
                   alt="GAMSTOP"
                   width={200}
                   height={40}
@@ -103,7 +73,7 @@ export default function Footer() {
                 />
               </a>
               <div className="justify-self-center">
-                <Image src="/18plus.png" alt="18+ only" width={64} height={64} className="h-10 w-auto" />
+                <Image src="/18pluss.png" alt="18+ only" width={64} height={64} className="h-10 w-auto" />
               </div>
             </div>
           </div>

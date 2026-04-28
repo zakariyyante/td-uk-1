@@ -14,7 +14,7 @@ export default function PrivacyPolicy() {
       
       <main className="container mx-auto px-4 py-8 sm:py-12 lg:py-16 max-w-4xl">
         <div className="bg-[color:var(--card-bg)] rounded-3xl p-6 sm:p-8 lg:p-12 border border-white/10 shadow-lg">
-          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[color:var(--foreground)] mb-6 sm:mb-8">
+          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[color:var(--primary-2)] mb-6 sm:mb-8">
             Privacy Policy
           </h1>
           
